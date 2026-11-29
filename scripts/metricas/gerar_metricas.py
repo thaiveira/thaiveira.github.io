@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
 """
+Gera as métricas da página metricas.html a partir da atividade pública no
+GitHub e no Codeberg. Nada depende de preenchimento manual.
+
 Saídas:
   - imagens/resumo.svg, commits.svg, dias_ativos.svg, linguagens.svg, quando.svg
-  - scripts/metricas/metrics_summary.json
+  - scripts/metricas/metrics_summary.json (dados + frases de resumo dos dados para a página)
 """
 import json
 import os
 import sys
 import time
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -25,8 +29,8 @@ USUARIO_GITHUB = "thaiveira"
 USUARIO_CODEBERG = "thaiveira"
 JANELA_MESES = 6
 FUSO_HORARIO = "America/Bahia"  
-LINGUAGENS_PESO = "commits"  
 TOP_LINGUAGENS = 6
+PRESERVADAS = ["JavaScript", "CSS"]  
 
 BASE = Path(__file__).resolve().parent
 RAIZ = BASE.parent.parent
@@ -54,8 +58,24 @@ DIAS_LONGO = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira",
               "sexta-feira", "sábado", "domingo"]
 FAIXAS = ["madrugada", "manhã", "tarde", "noite"]
 
-plt.rcParams["svg.fonttype"] = "path"  
-plt.rcParams["svg.hashsalt"] = "thaiveira-metricas"
+EXTENSOES = {
+    ".py": "Python", ".ipynb": "Python",
+    ".js": "JavaScript", ".mjs": "JavaScript", ".jsx": "JavaScript",
+    ".ts": "JavaScript", ".tsx": "JavaScript",
+    ".css": "CSS", ".scss": "CSS", ".sass": "CSS",
+    ".html": "HTML", ".htm": "HTML",
+    ".sh": "Shell", ".bash": "Shell",
+    ".yml": "YAML", ".yaml": "YAML",
+    ".sql": "SQL",
+    ".java": "Java",
+    ".lua": "Lua",
+    ".c": "C", ".h": "C", ".cpp": "C++",
+    ".go": "Go", ".rs": "Rust", ".php": "PHP", ".rb": "Ruby",
+}
+
+plt.rcParams["svg.fonttype"] = "path" 
+plt.rcParams["svg.hashsalt"] = "thaiveira-metricas"  
+
 
 def obter_fuso():
     try:
@@ -92,6 +112,7 @@ def carregar_fontes():
             fontes[chave] = fm.FontProperties(fname=str(arq))
     return fontes
 
+
 FONTES = carregar_fontes()
 
 
@@ -116,7 +137,7 @@ def requisitar(url, params=None, token=None):
             ultimo_erro = exc
             time.sleep(2 * (tentativa + 1))
             continue
-        if resp.status_code == 409:
+        if resp.status_code == 409:  
             return []
         if resp.status_code in (403, 429) and resp.headers.get("X-RateLimit-Remaining") == "0":
             raise ErroAPI("limite de requisições da API atingido "
@@ -157,6 +178,22 @@ def iso_utc(dt):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def linguagens_dos_arquivos(arquivos):
+    achadas = set()
+    for caminho in arquivos or []:
+        lang = EXTENSOES.get(Path(caminho).suffix.lower())
+        if lang:
+            achadas.add(lang)
+    return sorted(achadas)
+
+
+def arquivos_do_commit_github(nome_completo, sha, token):
+    dados = requisitar(f"https://api.github.com/repos/{nome_completo}/commits/{sha}",
+                       None, token)
+    if not isinstance(dados, dict):
+        return []
+    return [f.get("filename", "") for f in dados.get("files", [])]
+
 def coletar_github(inicio, token):
     base = "https://api.github.com"
     repos, commits = [], []
@@ -176,14 +213,18 @@ def coletar_github(inicio, token):
         if ultimo_push and ultimo_push < inicio:
             continue 
         lista = paginar(f"{base}/repos/{r['full_name']}/commits",
-                        {"author": USUARIO_GITHUB, "since": iso_utc(inicio)}, token)
+                        {"since": iso_utc(inicio)}, token)
         for c in lista:
+            autor = (c.get("author") or {}).get("login")
+            if autor and autor.lower() != USUARIO_GITHUB.lower():
+                continue
             quando = parse_data(c["commit"]["author"]["date"])
             if quando and quando >= inicio:
+                arquivos = arquivos_do_commit_github(r["full_name"], c["sha"], token)
                 commits.append({"fonte": "GitHub", "repo": r["name"],
-                                "sha": c["sha"], "quando": quando})
+                                "sha": c["sha"], "quando": quando,
+                                "arquivos": arquivos})
     return repos, commits
-
 
 def coletar_codeberg(inicio):
     base = "https://codeberg.org/api/v1"
@@ -205,7 +246,7 @@ def coletar_codeberg(inicio):
             continue
         lista = paginar(f"{base}/repos/{r['full_name']}/commits",
                         {"since": iso_utc(inicio), "stat": "false",
-                         "verification": "false", "files": "false"},
+                         "verification": "false", "files": "true"},
                         por_pagina=50, nome_limite="limit", ate_vazio=True,
                         max_paginas=20)
         for c in lista:
@@ -214,8 +255,10 @@ def coletar_codeberg(inicio):
                 continue
             quando = parse_data(c["commit"]["author"]["date"])
             if quando and quando >= inicio:
+                arquivos = [f.get("filename", "") for f in (c.get("files") or [])]
                 commits.append({"fonte": "Codeberg", "repo": r["name"],
-                                "sha": c["sha"], "quando": quando})
+                                "sha": c["sha"], "quando": quando,
+                                "arquivos": arquivos})
     return repos, commits
 
 def calcular_janela(agora):
@@ -234,7 +277,14 @@ def calcular_janela(agora):
 def normalizar_linguagem(lang):
     if not lang:
         return "Outras"
-    return "Python" if lang == "Jupyter Notebook" else lang
+    mapa = {
+        "Jupyter Notebook": "Python",
+        "CSS": "CSS",
+        "SCSS": "CSS",
+        "JavaScript": "JavaScript",
+        "TypeScript": "JavaScript",
+    }
+    return mapa.get(lang, lang)
 
 
 def maior_sequencia(dias):
@@ -268,6 +318,8 @@ def calcular(repos_gh, commits_gh, repos_cb, commits_cb, agora):
     commits = pd.DataFrame(commits_gh + commits_cb)
     if commits.empty:
         raise ErroAPI("nenhum commit encontrado na janela (provável falha de API)")
+    if "arquivos" not in commits:
+        commits["arquivos"] = [[] for _ in range(len(commits))]
     commits = commits.drop_duplicates(subset="sha")
     commits["quando"] = pd.to_datetime(commits["quando"], utc=True).dt.tz_convert(FUSO)
     commits = commits[commits["quando"] >= pd.Timestamp(inicio)].copy()
@@ -288,37 +340,28 @@ def calcular(repos_gh, commits_gh, repos_cb, commits_cb, agora):
     matriz = (pd.crosstab(commits["dia_semana"], commits["faixa"])
               .reindex(index=range(7), columns=range(4), fill_value=0))
 
-    if LINGUAGENS_PESO == "repos":
-        contagem = (commits.drop_duplicates("repo")["linguagem"].value_counts())
-    else:
-        contagem = commits["linguagem"].value_counts()
-        pct = (contagem / contagem.sum() * 100).round(1)
-    itens = [(n, float(v)) for n, v in pct.items()]
+    toques = Counter()
+    for arquivos in commits["arquivos"]:
+        for lang in linguagens_dos_arquivos(arquivos):
+            toques[lang] += 1
+    if not toques:
+       
+        toques = Counter(commits["linguagem"])
+    total_toques = sum(toques.values())
+    itens = [(lang, round(n / total_toques * 100, 1)) for lang, n in toques.items()]
 
-    PRESERVADAS = ["JavaScript", "CSS"]
     preservadas = [(n, v) for n, v in itens if n in PRESERVADAS]
-    restantes = sorted(
-        (t for t in itens if t[0] not in PRESERVADAS),
-        key=lambda t: -t[1],
-    )
+    restantes = sorted((t for t in itens if t[0] not in PRESERVADAS),
+                       key=lambda t: -t[1])
     vagas = max(TOP_LINGUAGENS - len(preservadas), 1)
     if len(restantes) > vagas:
         resto = round(sum(v for _, v in restantes[vagas - 1:]), 1)
         restantes = restantes[: vagas - 1] + [("Outras", resto)]
 
-    itens = restantes + preservadas
-    itens.sort(key=lambda t: (t[0] == "Outras", -t[1]))
-def normalizar_linguagem(lang):
-    if not lang:
-        return "Outras"
-    mapa = {
-        "Jupyter Notebook": "Python",
-        "CSS": "CSS",
-        "SCSS": "CSS",
-        "JavaScript": "JavaScript",
-        "TypeScript": "JavaScript",
-    }
-    return mapa.get(lang, lang)
+    somadas = {}
+    for nome, v in restantes + preservadas:
+        somadas[nome] = round(somadas.get(nome, 0) + v, 1)
+    itens = sorted(somadas.items(), key=lambda t: (t[0] == "Outras", -t[1]))
 
     novos = sum(1 for r in repos.values()
                 if r["criado_em"] and r["criado_em"] >= inicio)
@@ -343,14 +386,12 @@ def normalizar_linguagem(lang):
 def nome_mes(chave):
     return MESES_LONGO[int(chave.split("-")[1]) - 1]
 
-
 def montar_textos(m):
     meses_pico = m["por_mes"].idxmax()
     n_pico = int(m["por_mes"].max())
     faixa_pico = int(m["matriz"].sum(axis=0).idxmax())
     dia_pico = int(m["matriz"].sum(axis=1).idxmax())
     lider, pct_lider = m["linguagens"][0]
-    termo = "da atividade" if LINGUAGENS_PESO == "commits" else "dos repositórios ativos"
     tc = m["total_commits"]
     return {
         "resumo": (f"{tc} {plural(tc, 'commit', 'commits')} em {m['dias_total']} "
@@ -360,7 +401,7 @@ def montar_textos(m):
                     f"com {n_pico} {plural(n_pico, 'commit', 'commits')}."),
         "dias": (f"A maior sequência foi de {m['sequencia']} "
                  f"{plural(m['sequencia'], 'dia seguido', 'dias seguidos')} com atividade."),
-        "linguagens": f"{lider} lidera, com {pct_br(pct_lider)} {termo}.",
+        "linguagens": f"{lider} lidera, com {pct_br(pct_lider)} dos arquivos alterados nos commits.",
         "quando": (f"Programo mais de {FAIXAS[faixa_pico]}, "
                    f"e o dia mais movimentado é {DIAS_LONGO[dia_pico]}."),
     }
@@ -378,7 +419,6 @@ def criar_figura(largura, altura):
         boxstyle="round,pad=0,rounding_size=14",
         fc=TEMA["card"], ec=TEMA["borda"], lw=2))
     return fig, fundo
-
 
 def eixo(fig, largura, altura, x, y, w, h):
     ax = fig.add_axes([x / largura, 1 - (y + h) / altura, w / largura, h / altura])
@@ -422,7 +462,7 @@ def grafico_linguagens(nome, periodo, itens):
     n = len(itens)
     L, A = 640, 96 + 34 * n
     fig, fundo = criar_figura(L, A)
-    cabecalho(fundo, "linguagens", periodo)
+    cabecalho(fundo, "linguagens", periodo + " · por arquivos alterados nos commits")
     ax = eixo(fig, L, A, 150, 84, 450, 34 * n)
     nomes = [i[0] for i in itens]
     valores = [i[1] for i in itens]
@@ -483,6 +523,7 @@ def grafico_resumo(nome, periodo, m):
         texto(fundo, x, y + 44, rotulo, "corpo", 10, TEMA["suave"])
     salvar(fig, nome)
 
+
 def gerar_graficos(m):
     ini, fim = m["meses"][0], m["meses"][-1]
     periodo = f"últimos {JANELA_MESES} meses · {MESES[ini[1]-1]}/{ini[0]} a {MESES[fim[1]-1]}/{fim[0]}"
@@ -531,6 +572,7 @@ def processar(repos_gh, commits_gh, repos_cb, commits_cb, agora):
     escrever_resumo(m, textos, agora)
     return m
 
+
 def main():
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     agora = datetime.now(FUSO)
@@ -543,6 +585,7 @@ def main():
         sys.exit(f"ERRO: {exc}\nNenhum arquivo foi alterado.")
     print(f"Métricas atualizadas: {m['total_commits']} commits em "
           f"{m['repos_ativos']} repositórios, {m['dias_total']} dias ativos.")
+
 
 if __name__ == "__main__":
     main()
