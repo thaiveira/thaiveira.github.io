@@ -1,17 +1,69 @@
 {
-  "total_commits": 86,
-  "media_mensal": 14.3,
-  "mes_mais_ativo": "Mai 2026",
-  "linguagem_principal": "Python",
-  "total_horas": 234,
-  "topico_principal": "Python",
-  "janela": [
-    "2026-05",
-    "2026-06",
-    "2026-07",
-    "2026-08",
-    "2026-09",
-    "2026-10"
-  ],
-  "gerado_em": "2026-10-30"
+  "atualizado_em": "2026-11-29T03:21:59Z",
+  "atualizado_em_br": "29/11/2026",
+  "janela": {
+    "inicio": "2026-06-01",
+    "meses": [
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ]
+  },
+  "totais": {
+    "commits": 47,
+    "dias_com_atividade": 13,
+    "maior_sequencia_dias": 6,
+    "repositorios_ativos": 6,
+    "repositorios_publicos": 14,
+    "repositorios_novos": 3
+  },
+  "commits_por_mes": {
+    "2026-06": 1,
+    "2026-07": 0,
+    "2026-08": 0,
+    "2026-09": 1,
+    "2026-10": 44,
+    "2026-11": 1
+  },
+  "dias_ativos_por_mes": {
+    "2026-06": 1,
+    "2026-07": 0,
+    "2026-08": 0,
+    "2026-09": 1,
+    "2026-10": 10,
+    "2026-11": 1
+  },
+  "linguagens_pct": {
+    "Python": 31.9,
+    "Shell": 23.4,
+    "HTML": 8.5,
+    "Outras": 36.2
+  },
+  "quando": {
+    "por_dia_da_semana": {
+      "seg": 1,
+      "ter": 0,
+      "qua": 11,
+      "qui": 2,
+      "sex": 10,
+      "sáb": 15,
+      "dom": 8
+    },
+    "por_faixa": {
+      "madrugada": 27,
+      "manhã": 8,
+      "tarde": 9,
+      "noite": 3
+    }
+  },
+  "textos": {
+    "resumo": "47 commits em 13 dias diferentes, em 6 repositórios ativos.",
+    "commits": "O mês mais movimentado foi outubro, com 44 commits.",
+    "dias": "A maior sequência foi de 6 dias seguidos com atividade.",
+    "linguagens": "Python lidera, com 31,9% da atividade.",
+    "quando": "Programo mais de madrugada, e o dia mais movimentado é sábado."
+  }
 }

@@ -292,12 +292,33 @@ def calcular(repos_gh, commits_gh, repos_cb, commits_cb, agora):
         contagem = (commits.drop_duplicates("repo")["linguagem"].value_counts())
     else:
         contagem = commits["linguagem"].value_counts()
-    pct = (contagem / contagem.sum() * 100).round(1)
+        pct = (contagem / contagem.sum() * 100).round(1)
     itens = [(n, float(v)) for n, v in pct.items()]
-    if len(itens) > TOP_LINGUAGENS:
-        resto = round(sum(v for _, v in itens[TOP_LINGUAGENS - 1:]), 1)
-        itens = itens[:TOP_LINGUAGENS - 1] + [("Outras", resto)]
+
+    PRESERVADAS = ["JavaScript", "CSS"]
+    preservadas = [(n, v) for n, v in itens if n in PRESERVADAS]
+    restantes = sorted(
+        (t for t in itens if t[0] not in PRESERVADAS),
+        key=lambda t: -t[1],
+    )
+    vagas = max(TOP_LINGUAGENS - len(preservadas), 1)
+    if len(restantes) > vagas:
+        resto = round(sum(v for _, v in restantes[vagas - 1:]), 1)
+        restantes = restantes[: vagas - 1] + [("Outras", resto)]
+
+    itens = restantes + preservadas
     itens.sort(key=lambda t: (t[0] == "Outras", -t[1]))
+def normalizar_linguagem(lang):
+    if not lang:
+        return "Outras"
+    mapa = {
+        "Jupyter Notebook": "Python",
+        "CSS": "CSS",
+        "SCSS": "CSS",
+        "JavaScript": "JavaScript",
+        "TypeScript": "JavaScript",
+    }
+    return mapa.get(lang, lang)
 
     novos = sum(1 for r in repos.values()
                 if r["criado_em"] and r["criado_em"] >= inicio)
