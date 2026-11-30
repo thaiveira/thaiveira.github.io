@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="270.72pt" viewBox="0 0 460.8 270.72" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="272.88pt" viewBox="0 0 460.8 272.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,11 +20,11 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 270.72 
-L 460.8 270.72 
+   <path d="M 0 272.88 
+L 460.8 272.88 
 L 460.8 0 
 L 0 0 
-L 0 270.72 
+L 0 272.88 
 z
 " style="fill: none; opacity: 0"/>
   </g>
@@ -33,238 +33,238 @@ z
     <path d="M 11.52 1.44 
 L 449.28 1.44 
 Q 459.36 1.44 459.36 11.52 
-L 459.36 259.2 
-Q 459.36 269.28 449.28 269.28 
-L 11.52 269.28 
-Q 1.44 269.28 1.44 259.2 
+L 459.36 261.36 
+Q 459.36 271.44 449.28 271.44 
+L 11.52 271.44 
+Q 1.44 271.44 1.44 261.36 
 L 1.44 11.52 
 Q 1.44 1.44 11.52 1.44 
 z
-" clip-path="url(#p5174785a94)" style="fill: #1f1d28; stroke: #504078; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #1f1d28; stroke: #504078; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 86.4 80.64 
-L 167.04 80.64 
-L 167.04 97.92 
-L 86.4 97.92 
+    <path d="M 86.4 81.36 
+L 167.04 81.36 
+L 167.04 98.64 
+L 86.4 98.64 
 z
-" clip-path="url(#p5174785a94)" style="fill: #534385"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #534385"/>
    </g>
    <g id="patch_4">
-    <path d="M 171.36 80.64 
-L 252 80.64 
-L 252 97.92 
-L 171.36 97.92 
+    <path d="M 171.36 81.36 
+L 252 81.36 
+L 252 98.64 
+L 171.36 98.64 
 z
-" clip-path="url(#p5174785a94)" style="fill: #2f2c3d"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #2f2c3d"/>
    </g>
    <g id="patch_5">
-    <path d="M 256.32 80.64 
-L 336.96 80.64 
-L 336.96 97.92 
-L 256.32 97.92 
+    <path d="M 256.32 81.36 
+L 336.96 81.36 
+L 336.96 98.64 
+L 256.32 98.64 
 z
-" clip-path="url(#p5174785a94)" style="fill: #504180"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #504180"/>
    </g>
    <g id="patch_6">
-    <path d="M 341.28 80.64 
-L 421.92 80.64 
-L 421.92 97.92 
-L 341.28 97.92 
+    <path d="M 341.28 81.36 
+L 421.92 81.36 
+L 421.92 98.64 
+L 341.28 98.64 
 z
-" clip-path="url(#p5174785a94)" style="fill: #634f9a"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #634f9a"/>
    </g>
    <g id="patch_7">
-    <path d="M 86.4 102.24 
-L 167.04 102.24 
-L 167.04 119.52 
-L 86.4 119.52 
+    <path d="M 86.4 102.96 
+L 167.04 102.96 
+L 167.04 120.24 
+L 86.4 120.24 
 z
-" clip-path="url(#p5174785a94)" style="fill: #504180"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #504180"/>
    </g>
    <g id="patch_8">
-    <path d="M 171.36 102.24 
-L 252 102.24 
-L 252 119.52 
-L 171.36 119.52 
+    <path d="M 171.36 102.96 
+L 252 102.96 
+L 252 120.24 
+L 171.36 120.24 
 z
-" clip-path="url(#p5174785a94)" style="fill: #2f2c3d"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #2f2c3d"/>
    </g>
    <g id="patch_9">
-    <path d="M 256.32 102.24 
-L 336.96 102.24 
-L 336.96 119.52 
-L 256.32 119.52 
+    <path d="M 256.32 102.96 
+L 336.96 102.96 
+L 336.96 120.24 
+L 256.32 120.24 
 z
-" clip-path="url(#p5174785a94)" style="fill: #4d3f7c"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #4d3f7c"/>
    </g>
    <g id="patch_10">
-    <path d="M 341.28 102.24 
-L 421.92 102.24 
-L 421.92 119.52 
-L 341.28 119.52 
+    <path d="M 341.28 102.96 
+L 421.92 102.96 
+L 421.92 120.24 
+L 341.28 120.24 
 z
-" clip-path="url(#p5174785a94)" style="fill: #6953a3"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #6953a3"/>
    </g>
    <g id="patch_11">
-    <path d="M 86.4 123.84 
-L 167.04 123.84 
-L 167.04 141.12 
-L 86.4 141.12 
+    <path d="M 86.4 124.56 
+L 167.04 124.56 
+L 167.04 141.84 
+L 86.4 141.84 
 z
-" clip-path="url(#p5174785a94)" style="fill: #5a488e"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #5a488e"/>
    </g>
    <g id="patch_12">
-    <path d="M 171.36 123.84 
-L 252 123.84 
-L 252 141.12 
-L 171.36 141.12 
+    <path d="M 171.36 124.56 
+L 252 124.56 
+L 252 141.84 
+L 171.36 141.84 
 z
-" clip-path="url(#p5174785a94)" style="fill: #66519f"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #66519f"/>
    </g>
    <g id="patch_13">
-    <path d="M 256.32 123.84 
-L 336.96 123.84 
-L 336.96 141.12 
-L 256.32 141.12 
+    <path d="M 256.32 124.56 
+L 336.96 124.56 
+L 336.96 141.84 
+L 256.32 141.84 
 z
-" clip-path="url(#p5174785a94)" style="fill: #504180"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #504180"/>
    </g>
    <g id="patch_14">
-    <path d="M 341.28 123.84 
-L 421.92 123.84 
-L 421.92 141.12 
-L 341.28 141.12 
+    <path d="M 341.28 124.56 
+L 421.92 124.56 
+L 421.92 141.84 
+L 341.28 141.84 
 z
-" clip-path="url(#p5174785a94)" style="fill: #534385"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #534385"/>
    </g>
    <g id="patch_15">
-    <path d="M 86.4 145.44 
-L 167.04 145.44 
-L 167.04 162.72 
-L 86.4 162.72 
+    <path d="M 86.4 146.16 
+L 167.04 146.16 
+L 167.04 163.44 
+L 86.4 163.44 
 z
-" clip-path="url(#p5174785a94)" style="fill: #6953a3"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #6953a3"/>
    </g>
    <g id="patch_16">
-    <path d="M 171.36 145.44 
-L 252 145.44 
-L 252 162.72 
-L 171.36 162.72 
+    <path d="M 171.36 146.16 
+L 252 146.16 
+L 252 163.44 
+L 171.36 163.44 
 z
-" clip-path="url(#p5174785a94)" style="fill: #2f2c3d"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #2f2c3d"/>
    </g>
    <g id="patch_17">
-    <path d="M 256.32 145.44 
-L 336.96 145.44 
-L 336.96 162.72 
-L 256.32 162.72 
+    <path d="M 256.32 146.16 
+L 336.96 146.16 
+L 336.96 163.44 
+L 256.32 163.44 
 z
-" clip-path="url(#p5174785a94)" style="fill: #5a488e"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #5a488e"/>
    </g>
    <g id="patch_18">
-    <path d="M 341.28 145.44 
-L 421.92 145.44 
-L 421.92 162.72 
-L 341.28 162.72 
+    <path d="M 341.28 146.16 
+L 421.92 146.16 
+L 421.92 163.44 
+L 341.28 163.44 
 z
-" clip-path="url(#p5174785a94)" style="fill: #5d4a92"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #5d4a92"/>
    </g>
    <g id="patch_19">
-    <path d="M 86.4 167.04 
-L 167.04 167.04 
-L 167.04 184.32 
-L 86.4 184.32 
+    <path d="M 86.4 167.76 
+L 167.04 167.76 
+L 167.04 185.04 
+L 86.4 185.04 
 z
-" clip-path="url(#p5174785a94)" style="fill: #dd90ca"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #dd90ca"/>
    </g>
    <g id="patch_20">
-    <path d="M 171.36 167.04 
-L 252 167.04 
-L 252 184.32 
-L 171.36 184.32 
+    <path d="M 171.36 167.76 
+L 252 167.76 
+L 252 185.04 
+L 171.36 185.04 
 z
-" clip-path="url(#p5174785a94)" style="fill: #5d4a92"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #5d4a92"/>
    </g>
    <g id="patch_21">
-    <path d="M 256.32 167.04 
-L 336.96 167.04 
-L 336.96 184.32 
-L 256.32 184.32 
+    <path d="M 256.32 167.76 
+L 336.96 167.76 
+L 336.96 185.04 
+L 256.32 185.04 
 z
-" clip-path="url(#p5174785a94)" style="fill: #765cb5"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #765cb5"/>
    </g>
    <g id="patch_22">
-    <path d="M 341.28 167.04 
-L 421.92 167.04 
-L 421.92 184.32 
-L 341.28 184.32 
+    <path d="M 341.28 167.76 
+L 421.92 167.76 
+L 421.92 185.04 
+L 341.28 185.04 
 z
-" clip-path="url(#p5174785a94)" style="fill: #735ab1"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #735ab1"/>
    </g>
    <g id="patch_23">
-    <path d="M 86.4 188.64 
-L 167.04 188.64 
-L 167.04 205.92 
-L 86.4 205.92 
+    <path d="M 86.4 189.36 
+L 167.04 189.36 
+L 167.04 206.64 
+L 86.4 206.64 
 z
-" clip-path="url(#p5174785a94)" style="fill: #ff9fc7"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #ff9fc7"/>
    </g>
    <g id="patch_24">
-    <path d="M 171.36 188.64 
-L 252 188.64 
-L 252 205.92 
-L 171.36 205.92 
+    <path d="M 171.36 189.36 
+L 252 189.36 
+L 252 206.64 
+L 171.36 206.64 
 z
-" clip-path="url(#p5174785a94)" style="fill: #2f2c3d"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #2f2c3d"/>
    </g>
    <g id="patch_25">
-    <path d="M 256.32 188.64 
-L 336.96 188.64 
-L 336.96 205.92 
-L 256.32 205.92 
+    <path d="M 256.32 189.36 
+L 336.96 189.36 
+L 336.96 206.64 
+L 256.32 206.64 
 z
-" clip-path="url(#p5174785a94)" style="fill: #6c56a7"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #6c56a7"/>
    </g>
    <g id="patch_26">
-    <path d="M 341.28 188.64 
-L 421.92 188.64 
-L 421.92 205.92 
-L 341.28 205.92 
+    <path d="M 341.28 189.36 
+L 421.92 189.36 
+L 421.92 206.64 
+L 341.28 206.64 
 z
-" clip-path="url(#p5174785a94)" style="fill: #564689"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #564689"/>
    </g>
    <g id="patch_27">
-    <path d="M 86.4 210.24 
-L 167.04 210.24 
-L 167.04 227.52 
-L 86.4 227.52 
+    <path d="M 86.4 210.96 
+L 167.04 210.96 
+L 167.04 228.24 
+L 86.4 228.24 
 z
-" clip-path="url(#p5174785a94)" style="fill: #7c61bd"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #7c61bd"/>
    </g>
    <g id="patch_28">
-    <path d="M 171.36 210.24 
-L 252 210.24 
-L 252 227.52 
-L 171.36 227.52 
+    <path d="M 171.36 210.96 
+L 252 210.96 
+L 252 228.24 
+L 171.36 228.24 
 z
-" clip-path="url(#p5174785a94)" style="fill: #4d3f7c"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #4d3f7c"/>
    </g>
    <g id="patch_29">
-    <path d="M 256.32 210.24 
-L 336.96 210.24 
-L 336.96 227.52 
-L 256.32 227.52 
+    <path d="M 256.32 210.96 
+L 336.96 210.96 
+L 336.96 228.24 
+L 256.32 228.24 
 z
-" clip-path="url(#p5174785a94)" style="fill: #735ab1"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #735ab1"/>
    </g>
    <g id="patch_30">
-    <path d="M 341.28 210.24 
-L 421.92 210.24 
-L 421.92 227.52 
-L 341.28 227.52 
+    <path d="M 341.28 210.96 
+L 421.92 210.96 
+L 421.92 228.24 
+L 341.28 228.24 
 z
-" clip-path="url(#p5174785a94)" style="fill: #66519f"/>
+" clip-path="url(#pda7193a2ae)" style="fill: #6c56a7"/>
    </g>
    <g id="text_1">
     <!-- quando eu programo -->
@@ -1617,7 +1617,7 @@ z
    </g>
    <g id="text_3">
     <!-- madrugada -->
-    <g style="fill: #a9a6b8" transform="translate(99.178594 71.27) scale(0.1 -0.1)">
+    <g style="fill: #a9a6b8" transform="translate(99.178594 71.99) scale(0.1 -0.1)">
      <defs>
       <path id="SpaceMono-Regular-116" d="M 909 -1280 
 L 909 -819 
@@ -1675,7 +1675,7 @@ z
    </g>
    <g id="text_4">
     <!-- manhã -->
-    <g style="fill: #a9a6b8" transform="translate(196.379219 71.27) scale(0.1 -0.1)">
+    <g style="fill: #a9a6b8" transform="translate(196.379219 71.99) scale(0.1 -0.1)">
      <defs>
       <path id="SpaceMono-Regular-f0" d="M 1786 -90 
 Q 1370 -90 1034 99 
@@ -1749,7 +1749,7 @@ z
    </g>
    <g id="text_5">
     <!-- tarde -->
-    <g style="fill: #a9a6b8" transform="translate(281.339219 71.27) scale(0.1 -0.1)">
+    <g style="fill: #a9a6b8" transform="translate(281.339219 71.99) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Regular-17e"/>
      <use xlink:href="#SpaceMono-Regular-d8" transform="translate(61.203125 0)"/>
      <use xlink:href="#SpaceMono-Regular-16c" transform="translate(122.40625 0)"/>
@@ -1759,7 +1759,7 @@ z
    </g>
    <g id="text_6">
     <!-- noite -->
-    <g style="fill: #a9a6b8" transform="translate(366.299219 71.27) scale(0.1 -0.1)">
+    <g style="fill: #a9a6b8" transform="translate(366.299219 71.99) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Regular-144"/>
      <use xlink:href="#SpaceMono-Regular-14e" transform="translate(61.203125 0)"/>
      <use xlink:href="#SpaceMono-Regular-124" transform="translate(122.40625 0)"/>
@@ -1769,7 +1769,7 @@ z
    </g>
    <g id="text_7">
     <!-- seg -->
-    <g style="fill: #a9a6b8" transform="translate(56.122969 93.4545) scale(0.11 -0.11)">
+    <g style="fill: #a9a6b8" transform="translate(56.122969 94.1745) scale(0.11 -0.11)">
      <use xlink:href="#SpaceMono-Regular-174"/>
      <use xlink:href="#SpaceMono-Regular-101" transform="translate(61.203125 0)"/>
      <use xlink:href="#SpaceMono-Regular-116" transform="translate(122.40625 0)"/>
@@ -1777,7 +1777,7 @@ z
    </g>
    <g id="text_8">
     <!-- 3 -->
-    <g style="fill: #fbfbfb" transform="translate(123.659844 93.075) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(123.659844 93.795) scale(0.1 -0.1)">
      <defs>
       <path id="SpaceMono-Bold-207" d="M 2022 -90 
 Q 1517 -90 1145 121 
@@ -1818,7 +1818,7 @@ z
    </g>
    <g id="text_9">
     <!-- 2 -->
-    <g style="fill: #fbfbfb" transform="translate(293.579844 93.075) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(293.579844 93.795) scale(0.1 -0.1)">
      <defs>
       <path id="SpaceMono-Bold-206" d="M 416 0 
 L 416 883 
@@ -1859,7 +1859,7 @@ z
    </g>
    <g id="text_10">
     <!-- 8 -->
-    <g style="fill: #fbfbfb" transform="translate(378.539844 93.075) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(378.539844 93.795) scale(0.1 -0.1)">
      <defs>
       <path id="SpaceMono-Bold-20c" d="M 1958 -90 
 Q 1459 -83 1094 73 
@@ -1918,7 +1918,7 @@ z
    </g>
    <g id="text_11">
     <!-- ter -->
-    <g style="fill: #a9a6b8" transform="translate(56.122969 115.0545) scale(0.11 -0.11)">
+    <g style="fill: #a9a6b8" transform="translate(56.122969 115.7745) scale(0.11 -0.11)">
      <use xlink:href="#SpaceMono-Regular-17e"/>
      <use xlink:href="#SpaceMono-Regular-101" transform="translate(61.203125 0)"/>
      <use xlink:href="#SpaceMono-Regular-16c" transform="translate(122.40625 0)"/>
@@ -1926,13 +1926,13 @@ z
    </g>
    <g id="text_12">
     <!-- 2 -->
-    <g style="fill: #fbfbfb" transform="translate(123.659844 114.675) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(123.659844 115.395) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-206"/>
     </g>
    </g>
    <g id="text_13">
     <!-- 1 -->
-    <g style="fill: #fbfbfb" transform="translate(293.579844 114.675) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(293.579844 115.395) scale(0.1 -0.1)">
      <defs>
       <path id="SpaceMono-Bold-205" d="M 422 0 
 L 422 806 
@@ -1956,7 +1956,7 @@ z
    </g>
    <g id="text_14">
     <!-- 10 -->
-    <g style="fill: #fbfbfb" transform="translate(375.479688 114.675) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(375.479688 115.395) scale(0.1 -0.1)">
      <defs>
       <path id="SpaceMono-Bold-204" d="M 1958 -90 
 Q 1190 -90 748 380 
@@ -2002,7 +2002,7 @@ z
    </g>
    <g id="text_15">
     <!-- qua -->
-    <g style="fill: #a9a6b8" transform="translate(56.122969 136.6545) scale(0.11 -0.11)">
+    <g style="fill: #a9a6b8" transform="translate(56.122969 137.3745) scale(0.11 -0.11)">
      <defs>
       <path id="SpaceMono-Regular-16b" d="M 2989 -1280 
 L 2989 486 
@@ -2049,7 +2049,7 @@ z
    </g>
    <g id="text_16">
     <!-- 5 -->
-    <g style="fill: #fbfbfb" transform="translate(123.659844 136.275) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(123.659844 136.995) scale(0.1 -0.1)">
      <defs>
       <path id="SpaceMono-Bold-209" d="M 2035 -90 
 Q 1491 -90 1113 105 
@@ -2090,7 +2090,7 @@ z
    </g>
    <g id="text_17">
     <!-- 9 -->
-    <g style="fill: #fbfbfb" transform="translate(208.619844 136.275) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(208.619844 136.995) scale(0.1 -0.1)">
      <defs>
       <path id="SpaceMono-Bold-20d" d="M 1984 -90 
 Q 1549 -90 1200 73 
@@ -2137,19 +2137,19 @@ z
    </g>
    <g id="text_18">
     <!-- 2 -->
-    <g style="fill: #fbfbfb" transform="translate(293.579844 136.275) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(293.579844 136.995) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-206"/>
     </g>
    </g>
    <g id="text_19">
     <!-- 3 -->
-    <g style="fill: #fbfbfb" transform="translate(378.539844 136.275) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(378.539844 136.995) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-207"/>
     </g>
    </g>
    <g id="text_20">
     <!-- qui -->
-    <g style="fill: #a9a6b8" transform="translate(56.122969 158.2545) scale(0.11 -0.11)">
+    <g style="fill: #a9a6b8" transform="translate(56.122969 158.9745) scale(0.11 -0.11)">
      <use xlink:href="#SpaceMono-Regular-16b"/>
      <use xlink:href="#SpaceMono-Regular-187" transform="translate(61.203125 0)"/>
      <use xlink:href="#SpaceMono-Regular-124" transform="translate(122.40625 0)"/>
@@ -2157,20 +2157,20 @@ z
    </g>
    <g id="text_21">
     <!-- 10 -->
-    <g style="fill: #fbfbfb" transform="translate(120.599688 157.875) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(120.599688 158.595) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-205"/>
      <use xlink:href="#SpaceMono-Bold-204" transform="translate(61.203125 0)"/>
     </g>
    </g>
    <g id="text_22">
     <!-- 5 -->
-    <g style="fill: #fbfbfb" transform="translate(293.579844 157.875) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(293.579844 158.595) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-209"/>
     </g>
    </g>
    <g id="text_23">
     <!-- 6 -->
-    <g style="fill: #fbfbfb" transform="translate(378.539844 157.875) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(378.539844 158.595) scale(0.1 -0.1)">
      <defs>
       <path id="SpaceMono-Bold-20a" d="M 1958 -90 
 Q 1517 -90 1155 99 
@@ -2217,7 +2217,7 @@ z
    </g>
    <g id="text_24">
     <!-- sex -->
-    <g style="fill: #a9a6b8" transform="translate(56.122969 179.8545) scale(0.11 -0.11)">
+    <g style="fill: #a9a6b8" transform="translate(56.122969 180.5745) scale(0.11 -0.11)">
      <defs>
       <path id="SpaceMono-Regular-1a7" d="M 454 0 
 L 1466 1587 
@@ -2246,20 +2246,20 @@ z
    </g>
    <g id="text_25">
     <!-- 35 -->
-    <g style="fill: #17151f" transform="translate(120.599688 179.475) scale(0.1 -0.1)">
+    <g style="fill: #17151f" transform="translate(120.599688 180.195) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-207"/>
      <use xlink:href="#SpaceMono-Bold-209" transform="translate(61.203125 0)"/>
     </g>
    </g>
    <g id="text_26">
     <!-- 6 -->
-    <g style="fill: #fbfbfb" transform="translate(208.619844 179.475) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(208.619844 180.195) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-20a"/>
     </g>
    </g>
    <g id="text_27">
     <!-- 14 -->
-    <g style="fill: #fbfbfb" transform="translate(290.519688 179.475) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(290.519688 180.195) scale(0.1 -0.1)">
      <defs>
       <path id="SpaceMono-Bold-208" d="M 2240 0 
 L 2240 845 
@@ -2289,14 +2289,14 @@ z
    </g>
    <g id="text_28">
     <!-- 13 -->
-    <g style="fill: #fbfbfb" transform="translate(375.479688 179.475) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(375.479688 180.195) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-205"/>
      <use xlink:href="#SpaceMono-Bold-207" transform="translate(61.203125 0)"/>
     </g>
    </g>
    <g id="text_29">
     <!-- sáb -->
-    <g style="fill: #a9a6b8" transform="translate(56.122969 201.4545) scale(0.11 -0.11)">
+    <g style="fill: #a9a6b8" transform="translate(56.122969 202.1745) scale(0.11 -0.11)">
      <defs>
       <path id="SpaceMono-Regular-f3" d="M 2106 -90 
 Q 1798 -90 1491 54 
@@ -2342,27 +2342,27 @@ z
    </g>
    <g id="text_30">
     <!-- 41 -->
-    <g style="fill: #17151f" transform="translate(120.599688 201.075) scale(0.1 -0.1)">
+    <g style="fill: #17151f" transform="translate(120.599688 201.795) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-208"/>
      <use xlink:href="#SpaceMono-Bold-205" transform="translate(61.203125 0)"/>
     </g>
    </g>
    <g id="text_31">
     <!-- 11 -->
-    <g style="fill: #fbfbfb" transform="translate(290.519688 201.075) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(290.519688 201.795) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-205"/>
      <use xlink:href="#SpaceMono-Bold-205" transform="translate(61.203125 0)"/>
     </g>
    </g>
    <g id="text_32">
     <!-- 4 -->
-    <g style="fill: #fbfbfb" transform="translate(378.539844 201.075) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(378.539844 201.795) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-208"/>
     </g>
    </g>
    <g id="text_33">
     <!-- dom -->
-    <g style="fill: #a9a6b8" transform="translate(56.122969 223.0545) scale(0.11 -0.11)">
+    <g style="fill: #a9a6b8" transform="translate(56.122969 223.7745) scale(0.11 -0.11)">
      <use xlink:href="#SpaceMono-Regular-fb"/>
      <use xlink:href="#SpaceMono-Regular-14e" transform="translate(61.203125 0)"/>
      <use xlink:href="#SpaceMono-Regular-141" transform="translate(122.40625 0)"/>
@@ -2370,33 +2370,34 @@ z
    </g>
    <g id="text_34">
     <!-- 16 -->
-    <g style="fill: #fbfbfb" transform="translate(120.599688 222.675) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(120.599688 223.395) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-205"/>
      <use xlink:href="#SpaceMono-Bold-20a" transform="translate(61.203125 0)"/>
     </g>
    </g>
    <g id="text_35">
     <!-- 1 -->
-    <g style="fill: #fbfbfb" transform="translate(208.619844 222.675) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(208.619844 223.395) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-205"/>
     </g>
    </g>
    <g id="text_36">
     <!-- 13 -->
-    <g style="fill: #fbfbfb" transform="translate(290.519688 222.675) scale(0.1 -0.1)">
+    <g style="fill: #fbfbfb" transform="translate(290.519688 223.395) scale(0.1 -0.1)">
      <use xlink:href="#SpaceMono-Bold-205"/>
      <use xlink:href="#SpaceMono-Bold-207" transform="translate(61.203125 0)"/>
     </g>
    </g>
    <g id="text_37">
-    <!-- 9 -->
-    <g style="fill: #fbfbfb" transform="translate(378.539844 222.675) scale(0.1 -0.1)">
-     <use xlink:href="#SpaceMono-Bold-20d"/>
+    <!-- 11 -->
+    <g style="fill: #fbfbfb" transform="translate(375.479688 223.395) scale(0.1 -0.1)">
+     <use xlink:href="#SpaceMono-Bold-205"/>
+     <use xlink:href="#SpaceMono-Bold-205" transform="translate(61.203125 0)"/>
     </g>
    </g>
    <g id="text_38">
     <!-- madrugada 0h–6h · manhã 6h–12h · tarde 12h–18h · noite 18h–24h -->
-    <g style="fill: #a9a6b8" transform="translate(17.28 253.071) scale(0.09 -0.09)">
+    <g style="fill: #a9a6b8" transform="translate(17.28 257.04) scale(0.09 -0.09)">
      <defs>
       <path id="SpaceMono-Regular-25e" d="M 467 1434 
 L 467 1894 
@@ -2569,8 +2570,8 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p5174785a94">
-   <rect x="0" y="0" width="460.8" height="270.72"/>
+  <clipPath id="pda7193a2ae">
+   <rect x="0" y="0" width="460.8" height="272.88"/>
   </clipPath>
  </defs>
 </svg>
