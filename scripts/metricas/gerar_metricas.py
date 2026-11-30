@@ -431,9 +431,55 @@ def texto(ax, x, y, conteudo, tipo, tamanho, cor, ha="left", va="top"):
     ax.text(x, y, conteudo, fontproperties=fonte(tipo, tamanho),
             color=cor, ha=ha, va=va)
 
-def cabecalho(fundo, titulo, periodo):
+_MEDIDOR = {}
+
+def largura_texto(conteudo, tipo, tamanho):
+    if "fig" not in _MEDIDOR:
+        _MEDIDOR["fig"] = plt.figure(figsize=(1, 1), dpi=100)
+    fig = _MEDIDOR["fig"]
+    t = fig.text(0, 0, conteudo, fontproperties=fonte(tipo, tamanho))
+    largura = t.get_window_extent(renderer=fig.canvas.get_renderer()).width
+    t.remove()
+    return largura
+
+def altura_linha(tamanho):
+    return tamanho * 100 / 72 * 1.25
+
+def quebrar_texto(conteudo, tipo, tamanho, largura_max):
+    linhas, atual = [], ""
+    for trecho in conteudo.split(" · "):
+        if largura_texto(trecho, tipo, tamanho) > largura_max:
+            if atual:
+                linhas.append(atual)
+            parcial = ""
+            for palavra in trecho.split(" "):
+                teste = (parcial + " " + palavra).strip()
+                if parcial and largura_texto(teste, tipo, tamanho) > largura_max:
+                    linhas.append(parcial)
+                    parcial = palavra
+                else:
+                    parcial = teste
+            atual = parcial
+            continue
+        teste = f"{atual} · {trecho}" if atual else trecho
+        if atual and largura_texto(teste, tipo, tamanho) > largura_max:
+            linhas.append(atual)
+            atual = trecho
+        else:
+            atual = teste
+    if atual:
+        linhas.append(atual)
+    return linhas
+
+def preparar_cabecalho(periodo, largura):
+    linhas = quebrar_texto(periodo, "corpo", 10, largura - 48)
+    topo = max(84, int(round(52 + altura_linha(10) * len(linhas) + 16)))
+    return linhas, topo
+
+def cabecalho(fundo, titulo, linhas):
     texto(fundo, 24, 18, titulo, "titulo", 24, TEMA["texto"])
-    texto(fundo, 24, 52, periodo, "corpo", 10, TEMA["suave"])
+    for i, linha in enumerate(linhas):
+        texto(fundo, 24, 52 + i * altura_linha(10), linha, "corpo", 10, TEMA["suave"])
 
 def salvar(fig, nome):
     PASTA_GRAFICOS.mkdir(parents=True, exist_ok=True)
@@ -441,10 +487,12 @@ def salvar(fig, nome):
     plt.close(fig)
 
 def grafico_barras(nome, titulo, periodo, rotulos, valores):
-    L, A = 640, 300
+    L = 640
+    linhas, topo = preparar_cabecalho(periodo, L)
+    A = topo + 216
     fig, fundo = criar_figura(L, A)
-    cabecalho(fundo, titulo, periodo)
-    ax = eixo(fig, L, A, 24, 84, 592, 170)
+    cabecalho(fundo, titulo, linhas)
+    ax = eixo(fig, L, A, 24, topo, 592, 170)
     maximo = max(valores) if max(valores) > 0 else 1
     cores = [TEMA["rosa"] if v == max(valores) and v > 0 else TEMA["lilas"] for v in valores]
     ax.bar(range(len(valores)), valores, width=0.62, color=cores)
@@ -460,10 +508,12 @@ def grafico_barras(nome, titulo, periodo, rotulos, valores):
 
 def grafico_linguagens(nome, periodo, itens):
     n = len(itens)
-    L, A = 640, 96 + 34 * n
+    L = 640
+    linhas, topo = preparar_cabecalho(periodo + " · por arquivos alterados nos commits", L)
+    A = topo + 12 + 34 * n
     fig, fundo = criar_figura(L, A)
-    cabecalho(fundo, "linguagens", periodo + " · por arquivos alterados nos commits")
-    ax = eixo(fig, L, A, 150, 84, 450, 34 * n)
+    cabecalho(fundo, "linguagens", linhas)
+    ax = eixo(fig, L, A, 150, topo, 450, 34 * n)
     nomes = [i[0] for i in itens]
     valores = [i[1] for i in itens]
     cores = [TEMA["rosa"] if i == 0 else TEMA["lilas"] for i in range(n)]
@@ -480,12 +530,21 @@ def grafico_linguagens(nome, periodo, itens):
     salvar(fig, nome)
 
 def grafico_quando(nome, periodo, matriz):
-    L, A = 640, 376
+    L = 640
+    linhas, topo = preparar_cabecalho(periodo + " · horário de Brasília", L)
+    legenda = quebrar_texto(
+        "madrugada 0h–6h · manhã 6h–12h · tarde 12h–18h · noite 18h–24h",
+        "corpo", 9, L - 48)
+    h_leg = altura_linha(9)
+    x0, larg, alt, gap = 120, 112, 24, 6
+    y0 = topo + 28
+    fim_linhas = y0 + 7 * (alt + gap) - gap
+    topo_legenda = fim_linhas + 26
+    A = int(round(topo_legenda + len(legenda) * h_leg + 20))
     fig, fundo = criar_figura(L, A)
-    cabecalho(fundo, "quando eu programo", periodo + " · horário de Brasília")
+    cabecalho(fundo, "quando eu programo", linhas)
     mapa = LinearSegmentedColormap.from_list("calor", ["#4a3d78", TEMA["lilas"], TEMA["rosa"]])
     maximo = max(int(matriz.values.max()), 1)
-    x0, y0, larg, alt, gap = 120, 112, 112, 24, 6
     for j, faixa in enumerate(FAIXAS):
         texto(fundo, x0 + j * (larg + gap) + larg / 2, y0 - 8, faixa, "corpo", 10,
               TEMA["suave"], ha="center", va="bottom")
@@ -500,14 +559,13 @@ def grafico_quando(nome, periodo, matriz):
                 cor_txt = TEMA["tinta"] if v / maximo > 0.55 else TEMA["texto"]
                 texto(fundo, x0 + j * (larg + gap) + larg / 2, y + alt / 2, str(v),
                       "negrito", 10, cor_txt, ha="center", va="center")
-    texto(fundo, 24, A - 20, "madrugada 0h–6h · manhã 6h–12h · tarde 12h–18h · noite 18h–24h",
-          "corpo", 9, TEMA["suave"], va="bottom")
+    for i, linha in enumerate(legenda):
+        texto(fundo, 24, topo_legenda + i * h_leg, linha, "corpo", 9, TEMA["suave"])
     salvar(fig, nome)
 
 def grafico_resumo(nome, periodo, m):
-    L, A = 640, 250
-    fig, fundo = criar_figura(L, A)
-    cabecalho(fundo, "resumo", periodo)
+    L = 640
+    linhas, topo = preparar_cabecalho(periodo, L)
     cartoes = [
         (m["total_commits"], "commits"),
         (m["dias_total"], "dias com atividade"),
@@ -516,13 +574,19 @@ def grafico_resumo(nome, periodo, m):
         (m["repos_total"], "repositórios públicos"),
         (m["repos_novos"], "repositórios novos"),
     ]
-    for i, (valor, rotulo) in enumerate(cartoes):
+    h_rot = altura_linha(10)
+    rotulos = [quebrar_texto(r, "corpo", 10, 176) for _, r in cartoes]
+    passo = 44 + max(len(r) for r in rotulos) * h_rot + 16
+    A = int(round(topo + 2 * passo + 14))
+    fig, fundo = criar_figura(L, A)
+    cabecalho(fundo, "resumo", linhas)
+    for i, (valor, _) in enumerate(cartoes):
         x = 24 + (i % 3) * 200
-        y = 84 + (i // 3) * 76
+        y = topo + (i // 3) * passo
         texto(fundo, x, y, str(valor), "titulo", 34, TEMA["rosa"])
-        texto(fundo, x, y + 44, rotulo, "corpo", 10, TEMA["suave"])
+        for k, linha in enumerate(rotulos[i]):
+            texto(fundo, x, y + 44 + k * h_rot, linha, "corpo", 10, TEMA["suave"])
     salvar(fig, nome)
-
 
 def gerar_graficos(m):
     ini, fim = m["meses"][0], m["meses"][-1]
