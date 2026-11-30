@@ -1064,8 +1064,8 @@ z
    <g id="patch_9">
     <path d="M 381.397347 183.6 
 L 424.145455 183.6 
-L 424.145455 150.96 
-L 381.397347 150.96 
+L 424.145455 149.970909 
+L 381.397347 149.970909 
 z
 " clip-path="url(#pf4481f9d7d)" style="fill: #8a6bd1"/>
    </g>
@@ -1409,8 +1409,8 @@ z
     </g>
    </g>
    <g id="text_14">
-    <!-- 33 -->
-    <g style="fill: #fbfbfb" transform="translate(396.039057 143.0722) scale(0.11 -0.11)">
+    <!-- 34 -->
+    <g style="fill: #fbfbfb" transform="translate(396.039057 142.083109) scale(0.11 -0.11)">
      <defs>
       <path id="SpaceMono-Bold-207" d="M 2022 -90 
 Q 1517 -90 1145 121 
@@ -1445,9 +1445,30 @@ Q 3206 282 2864 96
 Q 2522 -90 2022 -90 
 z
 " transform="scale(0.015625)"/>
+      <path id="SpaceMono-Bold-208" d="M 2240 0 
+L 2240 845 
+L 243 845 
+L 243 2010 
+L 1485 4480 
+L 3085 4480 
+L 3085 1651 
+L 3738 1651 
+L 3738 845 
+L 3085 845 
+L 3085 0 
+L 2240 0 
+z
+M 973 1651 
+L 2240 1651 
+L 2240 4058 
+L 2125 4058 
+L 973 1766 
+L 973 1651 
+z
+" transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#SpaceMono-Bold-207"/>
-     <use xlink:href="#SpaceMono-Bold-207" transform="translate(61.203125 0)"/>
+     <use xlink:href="#SpaceMono-Bold-208" transform="translate(61.203125 0)"/>
     </g>
    </g>
   </g>
