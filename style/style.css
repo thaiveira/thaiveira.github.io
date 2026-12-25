@@ -572,3 +572,20 @@ img{
     padding: 24px 18px 32px;
   }
 }
+/* estrela piscando no index */
+.estrela-piscando{
+  image-rendering: pixelated;
+  animation: estrela-pisca 3.6s ease-in-out infinite;
+  filter: drop-shadow(0 0 4px rgba(138,107,209,.45));
+}
+
+@keyframes estrela-pisca{
+  0%, 100%{ opacity: 1;   transform: scale(1);    filter: drop-shadow(0 0 4px rgba(138,107,209,.45)); }
+  40%     { opacity: .6;  transform: scale(.94);  filter: drop-shadow(0 0 2px rgba(138,107,209,.25)); }
+  50%     { opacity: 1;   transform: scale(1.08); filter: drop-shadow(0 0 12px rgba(255,159,199,.85)); }
+  60%     { opacity: .75; transform: scale(.97);  filter: drop-shadow(0 0 3px rgba(138,107,209,.35)); }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .estrela-piscando{ animation: none; }
+}
