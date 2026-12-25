@@ -31,16 +31,16 @@ Meu site, portfólio e blog que é um playground que cresce e muda comigo. Feito
 ├── posts/                           # blog, um .html por post (+ imagens/ dos posts)
 ├── scripts/metricas/                # gerar_metricas.py, fontes e requirements.txt
 ├── style/style.css                  # visual do site
-├── *.html                           # index, sobre, portfolio, metricas, blog...
-├── feed.xml                         # RSS do blog
+├── *.html                           # páginas do site
+├── feed.xml                         # RSS do blog e news
 └── CNAME                            # domínio personalizado
 ```
 
 ## Métricas
 
-`scripts/metricas/gerar_metricas.py` busca commits dos últimos 6 meses e a distribuição de linguagens aqui no meu GiHub e lá no meu Codeberg. As horas de estudo vêm de `study_log.json`, que atualizo à mão.
+`scripts/metricas/gerar_metricas.py` busca commits dos últimos 6 meses e a distribuição de linguagens aqui no meu GiHub e lá no meu Codeberg.
 
-**Automático:** o workflow roda todo fim de mês e abre um **pull request** para eu revisar e aceitar.
+**Automático:** o workflow roda todo fim de mês e **commita** via actions.
 
 ## Deploy
 
