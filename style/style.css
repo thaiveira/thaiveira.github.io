@@ -587,5 +587,13 @@ img{
 }
 
 @media (prefers-reduced-motion: reduce){
-  .estrela-piscando{ animation: none; }
+  .estrela-piscando{
+    animation: estrela-pisca-suave 4s ease-in-out infinite;
+    filter: none;
+  }
+}
+
+@keyframes estrela-pisca-suave{
+  0%, 100%{ opacity: 1; }
+  50%     { opacity: .35; }
 }
