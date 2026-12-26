@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-01T10:09:00Z",
-  "atualizado_em_br": "01/12/2026",
+  "atualizado_em": "2026-12-26T05:03:28Z",
+  "atualizado_em_br": "26/12/2026",
   "janela": {
     "inicio": "2026-07-01",
     "meses": [
@@ -13,12 +13,12 @@
     ]
   },
   "totais": {
-    "commits": 221,
-    "dias_com_atividade": 46,
-    "maior_sequencia_dias": 6,
-    "repositorios_ativos": 6,
-    "repositorios_publicos": 14,
-    "repositorios_novos": 3
+    "commits": 270,
+    "dias_com_atividade": 63,
+    "maior_sequencia_dias": 11,
+    "repositorios_ativos": 7,
+    "repositorios_publicos": 15,
+    "repositorios_novos": 4
   },
   "commits_por_mes": {
     "2026-07": 16,
@@ -26,7 +26,7 @@
     "2026-09": 99,
     "2026-10": 72,
     "2026-11": 34,
-    "2026-12": 0
+    "2026-12": 49
   },
   "dias_ativos_por_mes": {
     "2026-07": 4,
@@ -34,38 +34,38 @@
     "2026-09": 7,
     "2026-10": 18,
     "2026-11": 17,
-    "2026-12": 0
+    "2026-12": 17
   },
   "linguagens_pct": {
-    "HTML": 56.4,
-    "CSS": 13.8,
-    "JavaScript": 9.7,
-    "Python": 8.7,
-    "YAML": 5.6,
-    "Outras": 5.6
+    "HTML": 52.6,
+    "CSS": 13.5,
+    "Python": 11.6,
+    "JavaScript": 8.8,
+    "YAML": 8.4,
+    "Outras": 5.2
   },
   "quando": {
     "por_dia_da_semana": {
-      "seg": 11,
-      "ter": 7,
-      "qua": 19,
-      "qui": 21,
-      "sex": 68,
-      "sáb": 55,
-      "dom": 40
+      "seg": 13,
+      "ter": 8,
+      "qua": 23,
+      "qui": 26,
+      "sex": 84,
+      "sáb": 73,
+      "dom": 43
     },
     "por_faixa": {
-      "madrugada": 112,
-      "manhã": 16,
-      "tarde": 46,
-      "noite": 47
+      "madrugada": 132,
+      "manhã": 17,
+      "tarde": 58,
+      "noite": 63
     }
   },
   "textos": {
-    "resumo": "221 commits em 46 dias diferentes, em 6 repositórios ativos.",
+    "resumo": "270 commits em 63 dias diferentes, em 7 repositórios ativos.",
     "commits": "O mês mais movimentado foi setembro, com 99 commits.",
-    "dias": "A maior sequência foi de 6 dias seguidos com atividade.",
-    "linguagens": "HTML lidera, com 56,4% dos arquivos alterados nos commits.",
+    "dias": "A maior sequência foi de 11 dias seguidos com atividade.",
+    "linguagens": "HTML lidera, com 52,6% dos arquivos alterados nos commits.",
     "quando": "Programo mais de madrugada, e o dia mais movimentado é sexta-feira."
   }
 }

@@ -1300,8 +1300,8 @@ z
    <g id="patch_9">
     <path d="M 381.397347 183.6 
 L 424.145455 183.6 
-L 424.145455 183.6 
-L 381.397347 183.6 
+L 424.145455 91.12 
+L 381.397347 91.12 
 z
 " clip-path="url(#pf4481f9d7d)" style="fill: #8a6bd1"/>
    </g>
@@ -1634,9 +1634,10 @@ z
     </g>
    </g>
    <g id="text_14">
-    <!-- 0 -->
-    <g style="fill: #fbfbfb" transform="translate(399.405229 175.7122) scale(0.11 -0.11)">
-     <use xlink:href="#SpaceMono-Bold-204"/>
+    <!-- 17 -->
+    <g style="fill: #fbfbfb" transform="translate(396.039057 83.2322) scale(0.11 -0.11)">
+     <use xlink:href="#SpaceMono-Bold-205"/>
+     <use xlink:href="#SpaceMono-Bold-20b" transform="translate(61.203125 0)"/>
     </g>
    </g>
   </g>
