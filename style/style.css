@@ -586,6 +586,26 @@ img{
   60%     { opacity: .75; transform: scale(.97);  filter: drop-shadow(0 0 3px rgba(138,107,209,.35)); }
 }
 
+.estrela-botao{
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: none;
+  border-radius: 8px;
+  line-height: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.estrela-botao:focus-visible{
+  outline: 3px solid var(--lilac);
+  outline-offset: 6px;
+}
+
+.estrela-botao img{ display: block; }
+.estrela-botao .icone-escuro{ display: none; }
+:root[data-theme="dark"] .estrela-botao .icone-claro{ display: none; }
+:root[data-theme="dark"] .estrela-botao .icone-escuro{ display: block; }
 @media (prefers-reduced-motion: reduce){
   .estrela-piscando{
     animation: estrela-pisca-suave 4s ease-in-out infinite;
