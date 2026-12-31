@@ -1260,8 +1260,8 @@ z
    <g id="patch_4">
     <path d="M 36.654545 183.6 
 L 79.402653 183.6 
-L 79.402653 161.84 
-L 36.654545 161.84 
+L 79.402653 164.948571 
+L 36.654545 164.948571 
 z
 " clip-path="url(#pf4481f9d7d)" style="fill: #8a6bd1"/>
    </g>
@@ -1276,34 +1276,34 @@ z
    <g id="patch_6">
     <path d="M 174.551666 183.6 
 L 217.299774 183.6 
-L 217.299774 145.52 
-L 174.551666 145.52 
+L 217.299774 150.96 
+L 174.551666 150.96 
 z
 " clip-path="url(#pf4481f9d7d)" style="fill: #8a6bd1"/>
    </g>
    <g id="patch_7">
     <path d="M 243.500226 183.6 
 L 286.248334 183.6 
-L 286.248334 85.68 
-L 243.500226 85.68 
+L 286.248334 99.668571 
+L 243.500226 99.668571 
 z
-" clip-path="url(#pf4481f9d7d)" style="fill: #ff9fc7"/>
+" clip-path="url(#pf4481f9d7d)" style="fill: #8a6bd1"/>
    </g>
    <g id="patch_8">
     <path d="M 312.448787 183.6 
 L 355.196894 183.6 
-L 355.196894 91.12 
-L 312.448787 91.12 
+L 355.196894 104.331429 
+L 312.448787 104.331429 
 z
 " clip-path="url(#pf4481f9d7d)" style="fill: #8a6bd1"/>
    </g>
    <g id="patch_9">
     <path d="M 381.397347 183.6 
 L 424.145455 183.6 
-L 424.145455 91.12 
-L 381.397347 91.12 
+L 424.145455 85.68 
+L 381.397347 85.68 
 z
-" clip-path="url(#pf4481f9d7d)" style="fill: #8a6bd1"/>
+" clip-path="url(#pf4481f9d7d)" style="fill: #ff9fc7"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
@@ -1452,7 +1452,7 @@ z
    <g id="matplotlib.axis_2"/>
    <g id="text_9">
     <!-- 4 -->
-    <g style="fill: #fbfbfb" transform="translate(54.662427 153.9522) scale(0.11 -0.11)">
+    <g style="fill: #fbfbfb" transform="translate(54.662427 157.060771) scale(0.11 -0.11)">
      <defs>
       <path id="SpaceMono-Bold-208" d="M 2240 0 
 L 2240 845 
@@ -1526,7 +1526,7 @@ z
    </g>
    <g id="text_11">
     <!-- 7 -->
-    <g style="fill: #fbfbfb" transform="translate(192.559548 137.6322) scale(0.11 -0.11)">
+    <g style="fill: #fbfbfb" transform="translate(192.559548 143.0722) scale(0.11 -0.11)">
      <defs>
       <path id="SpaceMono-Bold-20b" d="M 730 0 
 L 730 192 
@@ -1552,7 +1552,7 @@ z
    </g>
    <g id="text_12">
     <!-- 18 -->
-    <g style="fill: #fbfbfb" transform="translate(258.141936 77.7922) scale(0.11 -0.11)">
+    <g style="fill: #fbfbfb" transform="translate(258.141936 91.780771) scale(0.11 -0.11)">
      <defs>
       <path id="SpaceMono-Bold-205" d="M 422 0 
 L 422 806 
@@ -1628,16 +1628,51 @@ z
    </g>
    <g id="text_13">
     <!-- 17 -->
-    <g style="fill: #fbfbfb" transform="translate(327.090497 83.2322) scale(0.11 -0.11)">
+    <g style="fill: #fbfbfb" transform="translate(327.090497 96.443629) scale(0.11 -0.11)">
      <use xlink:href="#SpaceMono-Bold-205"/>
      <use xlink:href="#SpaceMono-Bold-20b" transform="translate(61.203125 0)"/>
     </g>
    </g>
    <g id="text_14">
-    <!-- 17 -->
-    <g style="fill: #fbfbfb" transform="translate(396.039057 83.2322) scale(0.11 -0.11)">
-     <use xlink:href="#SpaceMono-Bold-205"/>
-     <use xlink:href="#SpaceMono-Bold-20b" transform="translate(61.203125 0)"/>
+    <!-- 21 -->
+    <g style="fill: #fbfbfb" transform="translate(396.039057 77.7922) scale(0.11 -0.11)">
+     <defs>
+      <path id="SpaceMono-Bold-206" d="M 416 0 
+L 416 883 
+Q 416 1350 598 1644 
+Q 781 1939 1120 2108 
+Q 1459 2278 1914 2381 
+Q 2253 2458 2435 2563 
+Q 2618 2669 2688 2809 
+Q 2758 2950 2758 3136 
+Q 2758 3405 2563 3584 
+Q 2368 3763 2022 3763 
+Q 1658 3763 1440 3542 
+Q 1222 3322 1222 2931 
+L 1222 2650 
+L 378 2650 
+L 378 3008 
+Q 378 3430 573 3785 
+Q 768 4141 1129 4355 
+Q 1491 4570 1997 4570 
+Q 2534 4570 2892 4371 
+Q 3251 4173 3427 3853 
+Q 3603 3533 3603 3174 
+L 3603 3098 
+Q 3603 2541 3286 2166 
+Q 2970 1792 2253 1626 
+Q 1850 1536 1635 1430 
+Q 1421 1325 1341 1193 
+Q 1261 1062 1261 883 
+L 1261 806 
+L 3565 806 
+L 3565 0 
+L 416 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#SpaceMono-Bold-206"/>
+     <use xlink:href="#SpaceMono-Bold-205" transform="translate(61.203125 0)"/>
     </g>
    </g>
   </g>
